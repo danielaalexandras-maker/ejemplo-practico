@@ -1,0 +1,219 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Página Web Profesional</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f4f7fb;
+            color: #222;
+        }
+
+        header {
+            background: #101d36;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        header h1 {
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        .hero {
+            min-height: 450px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 50px 20px;
+            color: white;
+            background: linear-gradient(135deg, #101d36, #1261a0);
+        }
+
+        .hero h2 {
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            max-width: 600px;
+            line-height: 1.6;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 14px 30px;
+            background: #38bdf8;
+            color: #101d36;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            border: none;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: white;
+            transform: translateY(-3px);
+        }
+
+        .services {
+            padding: 60px 8%;
+            text-align: center;
+        }
+
+        .services h2 {
+            font-size: 32px;
+            margin-bottom: 35px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px 20px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px #00000012;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+        .card h3 {
+            color: #1261a0;
+            margin-bottom: 15px;
+        }
+
+        .contact {
+            background: #e6eef7;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        footer {
+            background: #101d36;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media(max-width: 600px) {
+            header {
+                justify-content: center;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 8px;
+                display: inline-block;
+            }
+
+            .hero h2 {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Mi Empresa</h1>
+
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="inicio">
+        <h2>Bienvenido a Nuestra Página Web</h2>
+
+        <p>
+            Creamos soluciones innovadoras para ayudarte
+            a crecer, destacar y alcanzar tus objetivos.
+        </p>
+
+        <a href="#servicios" class="btn">Conocer más</a>
+    </section>
+
+    <section class="services" id="servicios">
+        <h2>Nuestros Servicios</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>🚀 Innovación</h3>
+                <p>Soluciones modernas para tus proyectos.</p>
+            </div>
+
+            <div class="card">
+                <h3>💻 Tecnología</h3>
+                <p>Herramientas digitales para tu crecimiento.</p>
+            </div>
+
+            <div class="card">
+                <h3>⭐ Calidad</h3>
+                <p>Compromiso con los mejores resultados.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="contact" id="contacto">
+        <h2>Contáctanos</h2>
+        <p>Estamos listos para ayudarte.</p>
+
+        <button class="btn" onclick="contactar()">
+            Enviar mensaje
+        </button>
+    </section>
+
+    <footer>
+        <p>© 2026 Mi Empresa - Todos los derechos reservados</p>
+    </footer>
+
+    <script>
+        function contactar() {
+            alert("¡Gracias por comunicarte con nosotros!");
+        }
+    </script>
+
+</body>
+</html>
